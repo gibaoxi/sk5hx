@@ -5,10 +5,10 @@
     "chan_c": 0
   },
   "web": {
-    "port": 443
+    "port": 0
   },
 
-  "port": 25025,
+  "port": 25020,
   "ip": "cz-prg02.altare.global"
 
 }
