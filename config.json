@@ -1,14 +1,14 @@
 {
   "ports": {
-    "chan_a": 443,
+    "chan_a": 25020,
     "chan_b": 0,
     "chan_c": 0
   },
   "web": {
-    "port": 8080
+    "port": 443
   },
 
-  "port": 443,
-  "ip": "78.154.103.34"
+  "port": 25025,
+  "ip": "cz-prg02.altare.global"
 
 }
